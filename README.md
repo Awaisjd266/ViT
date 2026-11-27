@@ -1,6 +1,6 @@
 # Pavement ViT Research
 
-**Auditable road-crack segmentation from authentic image–mask data.** A modular PyTorch implementation guided by *Enhancing Road Pavement Crack Detection Using a Vision Transformer Approach* by Muhammad Awais Javeed, Zijie Zhou and Dawei Li.
+**Auditable road-crack segmentation from authentic image–mask data.** A modular PyTorch implementation guided by *Enhancing Road Pavement Crack Detection Using a Vision Transformer Approach* by Muhammad Awais Javeed.
 
 This project implements patch attention, progressive dense decoding, BCE–Dice training, five defined model families, dataset provenance, evaluation, uncertainty estimates and native-resolution tiled inference. It includes executable verification reports, not a claim to have reproduced the manuscript's accuracy or FPS.
 
